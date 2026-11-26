@@ -1,2 +1,2 @@
-# epub-hant-releases
-EPUB 正體轉換器的安裝檔與自動更新資訊
+# yuread-releases
+愉閱（YuRead）的安裝檔與自動更新資訊
